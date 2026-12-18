@@ -1,0 +1,687 @@
+[
+ {
+  "a": "Bobolo",
+  "b": "Miondo",
+  "category": "FOOD"
+ },
+ {
+  "a": "Poulet braisé",
+  "b": "Poisson braisé",
+  "category": "FOOD"
+ },
+ {
+  "a": "Ndolè",
+  "b": "Eru",
+  "category": "FOOD"
+ },
+ {
+  "a": "Koki",
+  "b": "met de pistache",
+  "category": "FOOD"
+ },
+ {
+  "a": "Plantain",
+  "b": "Banane",
+  "category": "FOOD"
+ },
+ {
+  "a": "Bouillie",
+  "b": "Kossam",
+  "category": "FOOD"
+ },
+ {
+  "a": "Sauce Kelen-kelen",
+  "b": "Sauce gombo",
+  "category": "FOOD"
+ },
+ {
+  "a": "Couscous maïs",
+  "b": "Couscous manioc",
+  "category": "FOOD"
+ },
+ {
+  "a": "Jus de foléré",
+  "b": "Jus de gingembre",
+  "category": "FOOD"
+ },
+ {
+  "a": "Poulet DG",
+  "b": "Poulet braisé",
+  "category": "FOOD"
+ },
+ {
+  "a": "Mangue",
+  "b": "Papaye",
+  "category": "FOOD"
+ },
+ {
+  "a": "Arachides",
+  "b": "Pistaches",
+  "category": "FOOD"
+ },
+ {
+  "a": "Manioc",
+  "b": "Igname",
+  "category": "FOOD"
+ },
+ {
+  "a": "Macabo",
+  "b": "Taro",
+  "category": "FOOD"
+ },
+ {
+  "a": "Café",
+  "b": "Thé",
+  "category": "FOOD"
+ },
+ {
+  "a": "Lait",
+  "b": "Yaourt",
+  "category": "FOOD"
+ },
+ {
+  "a": "Piment",
+  "b": "Poivre",
+  "category": "FOOD"
+ },
+ {
+  "a": "Huile rouge",
+  "b": "Huile d'arachide",
+  "category": "FOOD"
+ },
+ {
+  "a": "Feuilles de manioc",
+  "b": "Épinards",
+  "category": "FOOD"
+ },
+ {
+  "a": "Haricots",
+  "b": "Petits pois",
+  "category": "FOOD"
+ },
+ {
+  "a": "Sardine",
+  "b": "Maquereau",
+  "category": "FOOD"
+ },
+ {
+  "a": "Coupure de courant",
+  "b": "Coupure d'eau",
+  "category": "DAILY"
+ },
+ {
+  "a": "Seau",
+  "b": "Bassine",
+  "category": "DAILY"
+ },
+ {
+  "a": "Moustiquaire",
+  "b": "Insecticide",
+  "category": "DAILY"
+ },
+ {
+  "a": "Pagne",
+  "b": "Kaba",
+  "category": "DAILY"
+ },
+ {
+  "a": "Tapettes",
+  "b": "Babouches",
+  "category": "DAILY"
+ },
+ {
+  "a": "Fer à repasser",
+  "b": "Machine à coudre",
+  "category": "DAILY"
+ },
+ {
+  "a": "Lessive",
+  "b": "Vaisselle",
+  "category": "DAILY"
+ },
+ {
+  "a": "Balai",
+  "b": "Serpillère",
+  "category": "DAILY"
+ },
+ {
+  "a": "Crédit",
+  "b": "Forfait internet",
+  "category": "DAILY"
+ },
+ {
+  "a": "Orange Money",
+  "b": "MTN Mobile Money",
+  "category": "DAILY"
+ },
+ {
+  "a": "Coiffeur",
+  "b": "Couturier",
+  "category": "DAILY"
+ },
+ {
+  "a": "Tresses",
+  "b": "Mèches",
+  "category": "DAILY"
+ },
+ {
+  "a": "Savon",
+  "b": "Shampoing",
+  "category": "DAILY"
+ },
+ {
+  "a": "Parfum",
+  "b": "Déodorant",
+  "category": "DAILY"
+ },
+ {
+  "a": "Radio",
+  "b": "Télévision",
+  "category": "DAILY"
+ },
+ {
+  "a": "Réveil",
+  "b": "Montre",
+  "category": "DAILY"
+ },
+ {
+  "a": "Cahier",
+  "b": "Ardoise",
+  "category": "DAILY"
+ },
+ {
+  "a": "Uniforme",
+  "b": "Blouse",
+  "category": "DAILY"
+ },
+ {
+  "a": "Bic",
+  "b": "Crayon",
+  "category": "DAILY"
+ },
+ {
+  "a": "Bulletin",
+  "b": "Diplôme",
+  "category": "DAILY"
+ },
+ {
+  "a": "Concours",
+  "b": "Examen",
+  "category": "DAILY"
+ },
+ {
+  "a": "Matelas",
+  "b": "Natte",
+  "category": "DAILY"
+ },
+ {
+  "a": "Mortier",
+  "b": "Pilon",
+  "category": "DAILY"
+ },
+ {
+  "a": "Bouteille de gaz",
+  "b": "Charbon",
+  "category": "DAILY"
+ },
+ {
+  "a": "Parapluie",
+  "b": "Imperméable",
+  "category": "DAILY"
+ },
+ {
+  "a": "Chargeur",
+  "b": "Batterie externe",
+  "category": "DAILY"
+ },
+ {
+  "a": "Douala",
+  "b": "Yaoundé",
+  "category": "PLACES"
+ },
+ {
+  "a": "Taxi",
+  "b": "Moto-taxi",
+  "category": "PLACES"
+ },
+ {
+  "a": "Kribi",
+  "b": "Limbé",
+  "category": "PLACES"
+ },
+ {
+  "a": "Bafoussam",
+  "b": "Bamenda",
+  "category": "PLACES"
+ },
+ {
+  "a": "Garoua",
+  "b": "Maroua",
+  "category": "PLACES"
+ },
+ {
+  "a": "Marché Mokolo",
+  "b": "Marché Mboppi",
+  "category": "PLACES"
+ },
+ {
+  "a": "Mont Cameroun",
+  "b": "Mont Fébé",
+  "category": "PLACES"
+ },
+ {
+  "a": "Wouri",
+  "b": "Sanaga",
+  "category": "PLACES"
+ },
+ {
+  "a": "Aéroport",
+  "b": "Port",
+  "category": "PLACES"
+ },
+ {
+  "a": "Car de voyage",
+  "b": "Train",
+  "category": "PLACES"
+ },
+ {
+  "a": "Carrefour",
+  "b": "Rond-point",
+  "category": "PLACES"
+ },
+ {
+  "a": "Pharmacie",
+  "b": "Hôpital",
+  "category": "PLACES"
+ },
+ {
+  "a": "Église",
+  "b": "Mosquée",
+  "category": "PLACES"
+ },
+ {
+  "a": "Lycée",
+  "b": "Université",
+  "category": "PLACES"
+ },
+ {
+  "a": "Tourne-dos",
+  "b": "Restaurant",
+  "category": "PLACES"
+ },
+ {
+  "a": "Boutique",
+  "b": "Supermarché",
+  "category": "PLACES"
+ },
+ {
+  "a": "Plage",
+  "b": "Piscine",
+  "category": "PLACES"
+ },
+ {
+  "a": "Village",
+  "b": "Ville",
+  "category": "PLACES"
+ },
+ {
+  "a": "Stade Omnisport",
+  "b": "Stade de Japoma",
+  "category": "PLACES"
+ },
+ {
+  "a": "Pirogue",
+  "b": "Bateau",
+  "category": "PLACES"
+ },
+ {
+  "a": "Embouteillage",
+  "b": "Contrôle routier",
+  "category": "PLACES"
+ },
+ {
+  "a": "Station-service",
+  "b": "Garage",
+  "category": "PLACES"
+ },
+ {
+  "a": "Mini-cité",
+  "b": "Cité universitaire",
+  "category": "PLACES"
+ },
+ {
+  "a": "Pont",
+  "b": "Péage",
+  "category": "PLACES"
+ },
+ {
+  "a": "Mairie",
+  "b": "Préfecture",
+  "category": "PLACES"
+ },
+ {
+  "a": "Champ",
+  "b": "Jardin",
+  "category": "PLACES"
+ },
+ {
+  "a": "Buéa",
+  "b": "Dschang",
+  "category": "PLACES"
+ },
+ {
+  "a": "Makossa",
+  "b": "Bikutsi",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Lions Indomptables",
+  "b": "Lionnes Indomptables",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Samuel Eto'o",
+  "b": "Roger Milla",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Coupe d'Afrique",
+  "b": "Coupe du monde",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Football",
+  "b": "Handball",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Basket",
+  "b": "Volley",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Manu Dibango",
+  "b": "Petit-Pays",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Charlotte Dipanda",
+  "b": "Daphné",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Lady Ponce",
+  "b": "K-Tino",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Assiko",
+  "b": "Mangambeu",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Afrobeat",
+  "b": "Coupé-décalé",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Balafon",
+  "b": "Tam-tam",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Guitare",
+  "b": "Piano",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Ngondo",
+  "b": "Nguon",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Lutte traditionnelle",
+  "b": "Boxe",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Course de l'Espoir",
+  "b": "Marathon",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Cinéma",
+  "b": "Théâtre",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Série",
+  "b": "Film",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Chorale",
+  "b": "Fanfare",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Songo",
+  "b": "Jeu de dames",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Jeu de cartes",
+  "b": "Ludo",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Fête de la jeunesse",
+  "b": "Fête nationale",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Nollywood",
+  "b": "Hollywood",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Rap",
+  "b": "Reggae",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Arbitre",
+  "b": "Entraîneur",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Gardien de but",
+  "b": "Attaquant",
+  "category": "CULTURE"
+ },
+ {
+  "a": "Tontine",
+  "b": "Cotisation",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Mariage civil",
+  "b": "Mariage religieux",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Dot",
+  "b": "Fiançailles",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Baptême",
+  "b": "Anniversaire",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Veillée",
+  "b": "Funérailles",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Tonton",
+  "b": "Tata",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Grand-mère",
+  "b": "Belle-mère",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Cousin",
+  "b": "Neveu",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Beau-frère",
+  "b": "Belle-sœur",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Cadet",
+  "b": "Aîné",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Jumeaux",
+  "b": "Triplés",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Voisin",
+  "b": "Ami d'enfance",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Réunion de famille",
+  "b": "Réunion d'association",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Parrain",
+  "b": "Marraine",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Chef de quartier",
+  "b": "Maire",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Biberon",
+  "b": "Couche",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Repas du dimanche",
+  "b": "Réveillon",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Noël",
+  "b": "Nouvel An",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Tabaski",
+  "b": "Ramadan",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Cadeau",
+  "b": "Enveloppe",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Photographe",
+  "b": "Cameraman",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Salle des fêtes",
+  "b": "Bâche",
+  "category": "FAMILY"
+ },
+ {
+  "a": "DJ",
+  "b": "Orchestre",
+  "category": "FAMILY"
+ },
+ {
+  "a": "Témoin",
+  "b": "Garçon d'honneur",
+  "category": "FAMILY"
+ },
+ {
+  "a": "On va faire comment ?",
+  "b": "C'est comme ça",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Ndem",
+  "b": "Wahala",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Long crayon",
+  "b": "Grand quelqu'un",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Mbeng",
+  "b": "Au pays",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Nyanga",
+  "b": "Bien sapé",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Kongossa",
+  "b": "Radio trottoir",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Bolo",
+  "b": "Chômage",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Ndolo",
+  "b": "Jalousie",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Ça va aller",
+  "b": "On va gérer",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Tu es où ?",
+  "b": "J'arrive",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Bonne arrivée",
+  "b": "Bonne route",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "On est ensemble",
+  "b": "Courage",
+  "category": "EXPRESSIONS"
+ },
+ {
+  "a": "Ashia",
+  "b": "Pardon",
+  "category": "EXPRESSIONS"
+ }
+]
